@@ -1,0 +1,288 @@
+/* 基本設定 */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif; /* フォント */
+}
+
+/* ---------------------------- */
+/* header */
+.header {
+  background-color: #fff; /* 背景色 */
+  color: #000; /* 文字色 */
+  position: fixed;
+  width: 100%;
+  height: 80px;
+}
+
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  max-width: 1200px;
+  height: 100%;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+/* 「My Portfolio」 */
+.header-title {
+  font-size: 24px; /* フォントサイズ */
+  font-weight: bold; /* フォントの太さ */
+}
+
+.header-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+}
+
+.header-list {
+  list-style: none;
+  font-size: 18px;
+}
+
+.header-list a {
+  text-decoration: none;
+  color: #000;
+}
+
+/* ---------------------------- */
+/* main */
+.main {
+  padding-top: 80px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.section1 {
+  width: 100%;
+  margin: 0 auto;
+  padding: 60px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #fff;
+}
+
+.section2 {
+  width: 100%;
+  margin: 0 auto;
+  padding: 60px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #fff;
+}
+
+.section3 {
+  width: 100%;
+  margin: 0 auto;
+  padding: 60px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #fff;
+}
+
+.section-header {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: center;
+}
+
+.section-title {
+  font-size: 40px;
+  font-weight: bold;
+}
+
+.section-text {
+  font-size: 16px;
+}
+
+.section-content {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+}
+
+/* ---------------------------- */
+/* profile */
+.profile-container {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 20px;
+}
+
+.profile-image-container {
+  width: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.profile-image {
+  width: 50%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.profile-content {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 20px;
+}
+
+.profile-name {
+  display: flex;
+  align-items: end;
+  gap: 20px;
+}
+
+.profile-name-ja {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.profile-name-en {
+  font-size: 16px;
+  font-weight: normal;
+  padding-bottom: 4px;
+}
+
+.profile-items {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.profile-item {
+  list-style: none;
+  font-size: 16px;
+}
+
+/* ---------------------------- */
+/* favorite */
+.favorite-items {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+.favorite-item-list {
+  list-style: none;
+  display: grid;
+  grid-template-rows: auto 1fr;
+  aspect-ratio: 1 / 1;
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  padding: 30px;
+  background-color: #fff;
+}
+
+.favorite-item-title {
+  font-size: 20px;
+  text-align: center;
+}
+
+.favorite-item-text {
+  font-size: 20px;
+  font-weight: bold;
+  color: #333;
+  text-align: center;
+  align-self: center;
+}
+
+/* ---------------------------- */
+/* contact */
+.contact-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+}
+
+.contact-item {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  max-width: 600px;
+}
+
+.contact-item label {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.contact-item input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.contact-item textarea {
+  width: 100%;
+  padding: 5px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  resize: none;
+  height: 100px;
+}
+
+.contact-button button {
+  width: 100%;
+  padding: 10px 20px;
+  border-radius: 5px;
+  background-color: #333;
+  color: #fff;
+  border: 1px solid #ccc;
+  cursor: pointer;
+}
+
+.contact-button button:hover {
+  background-color: #555;
+  color: #fff;
+}
+
+/* ---------------------------- */
+/* footer */
+.footer {
+  width: 100%;
+  background-color: #333;
+  color: #fff;
+  padding: 20px;
+}
+
+.footer-text {
+  text-align: center;
+}
